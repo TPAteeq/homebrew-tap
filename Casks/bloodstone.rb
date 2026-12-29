@@ -1,6 +1,6 @@
 cask "bloodstone" do
-  version "0.3.0"
-  sha256 "03ddb792d6471b3de0cd0c4f5ea47faf14ec5fce08ee2857e892f2f78b39fd18"
+  version "0.3.1"
+  sha256 "965f4b80ee8ccc82bdeb449ad207db0507fb2d2e53fd2d475db6f83a2ef77522"
 
   url "https://github.com/TPAteeq/bloodstone/releases/download/v#{version}/Bloodstone-#{version}-macos-arm64.zip"
   name "Bloodstone"
