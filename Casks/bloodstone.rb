@@ -16,6 +16,7 @@ cask "bloodstone" do
 
   caveats <<~EOS
     Bloodstone has no Apple developer signature, so macOS stops it the first time.
-    Open System Settings > Privacy & Security and choose Open Anyway.
+    In that warning press Done, not Move to Trash, which removes the app.
+    Then open System Settings > Privacy & Security and choose Open Anyway.
   EOS
 end
